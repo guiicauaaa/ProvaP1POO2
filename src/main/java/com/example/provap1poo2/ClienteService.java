@@ -40,7 +40,7 @@ public class ClienteService {
                             return true;
                         }
                     } catch (NumberFormatException ignored) {
-                        // Ignora linhas mal formatadas, se houver
+                        // Ignora linhas mal formatadas
                     }
                 }
             }
